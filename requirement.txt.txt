@@ -1,0 +1,13 @@
+Technologies Used
+
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+SciPy
+
+
+Libraries
+pip install pandas numpy matplotlib seaborn scipy
+python inferential_statistics_analysis_in_dav.py
